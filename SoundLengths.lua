@@ -6924,6 +6924,7 @@ SpeakStoneSoundLengths_Pack_Cataclysm_Part1 = {
     ["27186_completion.ogg"] = 14.24,
     ["27186_description.ogg"] = 25.84,
     ["27186_progress.ogg"] = 1.12,
+    ["27187_completion.ogg"] = 3.20,
     ["27187_description.ogg"] = 16.07,
     ["27188_completion.ogg"] = 20.25,
     ["27188_description.ogg"] = 33.36,
